@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pixelverse-hackathon/static/css/main.0c756071.css",
+    "main.js": "/pixelverse-hackathon/static/js/main.109226e8.js",
+    "static/js/453.670e15c7.chunk.js": "/pixelverse-hackathon/static/js/453.670e15c7.chunk.js",
+    "index.html": "/pixelverse-hackathon/index.html",
+    "main.0c756071.css.map": "/pixelverse-hackathon/static/css/main.0c756071.css.map",
+    "main.109226e8.js.map": "/pixelverse-hackathon/static/js/main.109226e8.js.map",
+    "453.670e15c7.chunk.js.map": "/pixelverse-hackathon/static/js/453.670e15c7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c756071.css",
+    "static/js/main.109226e8.js"
+  ]
+}
